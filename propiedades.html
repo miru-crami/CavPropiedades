@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Propiedades | CavPropiedades</title>
+
+    <meta name="description"
+        content="Encuentra departamentos y propiedades en venta y arriendo con CavPropiedades.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="logo">
+            <a href="index.html">CavPropiedades</a>
+        </div>
+
+        <nav class="nav">
+
+            <a href="index.html">Inicio</a>
+
+            <a href="propiedades.html">Propiedades</a>
+
+            <a href="nosotros.html">Nosotros</a>
+
+            <a href="blog.html">Blog</a>
+
+            <a href="contacto.html">Contacto</a>
+
+        </nav>
+
+        <div class="menu-btn" id="menuBtn">
+            ☰
+        </div>
+
+    </header>
+
+    <!-- BANNER -->
+
+    <section class="page-banner">
+
+        <div class="container">
+
+            <h1>Propiedades Disponibles</h1>
+
+            <p>
+                Encuentra el departamento ideal para comprar o arrendar.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FILTROS -->
+
+    <section class="filtros">
+
+        <select id="filtroOperacion">
+
+            <option value="todos">
+                Todas las operaciones
+            </option>
+
+            <option value="venta">
+                Venta
+            </option>
+
+            <option value="arriendo">
+                Arriendo
+            </option>
+
+        </select>
+
+        <select id="filtroDormitorios">
+
+            <option value="todos">
+                Todos los dormitorios
+            </option>
+
+            <option value="1">1 Dormitorio</option>
+
+            <option value="2">2 Dormitorios</option>
+
+            <option value="3">3 Dormitorios</option>
+
+            <option value="4">4 Dormitorios</option>
+
+        </select>
+
+        <select id="filtroPrecio">
+
+            <option value="todos">
+                Todos los precios
+            </option>
+
+            <option value="100">
+                Hasta 100 MM
+            </option>
+
+            <option value="150">
+                Hasta 150 MM
+            </option>
+
+            <option value="200">
+                Hasta 200 MM
+            </option>
+
+            <option value="300">
+                Hasta 300 MM
+            </option>
+
+        </select>
+
+        <input
+            type="text"
+            id="busqueda"
+            placeholder="Buscar propiedad...">
+
+    </section>
+
+    <!-- LISTADO -->
+
+    <section class="destacadas">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span class="section-tag">
+                    PROPIEDADES
+                </span>
+
+                <h2>
+                    Departamentos Disponibles
+                </h2>
+
+                <p>
+                    Explora nuestras propiedades seleccionadas.
+                </p>
+
+            </div>
+
+            <div
+                id="contenedorPropiedades"
+                class="cards-grid">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+
+    <section class="cta">
+
+        <div class="container">
+
+            <h2>
+                ¿No encuentras la propiedad ideal?
+            </h2>
+
+            <p>
+                Contáctanos y encontraremos la mejor alternativa para ti.
+            </p>
+
+            <a
+                href="contacto.html"
+                class="btn-primary">
+
+                Solicitar Asesoría
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>CavPropiedades</h3>
+
+        <p>
+            Especialistas en venta, arriendo y posesiones efectivas.
+        </p>
+
+        <p>
+            Av. Ricardo Lyon 1874, Providencia
+        </p>
+
+        <p>
+            +56 9 9138 9889
+        </p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Inicio</a>
+
+            <a href="propiedades.html">Propiedades</a>
+
+            <a href="nosotros.html">Nosotros</a>
+
+            <a href="blog.html">Blog</a>
+
+            <a href="contacto.html">Contacto</a>
+
+        </div>
+
+    </footer>
+
+    <!-- BOTON VOLVER ARRIBA -->
+
+    <button id="btnTop">
+        ↑
+    </button>
+
+    <!-- JS -->
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
